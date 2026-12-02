@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="MANIFEST-SANAL-TARIM-BAHCEM-7F3A9C21-4E2B-4B8D-9A61-2C5E8D0B1F47" version="1.1.0"
+          xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+          xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                              http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                              http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ORG-SANAL-TARIM-BAHCEM">
+    <organization identifier="ORG-SANAL-TARIM-BAHCEM">
+      <title>Sanal Tarım Bahçem</title>
+      <item identifier="ITEM-SANAL-TARIM-BAHCEM-SU-DENEYI" identifierref="RES-SANAL-TARIM-BAHCEM-SCO" isvisible="true">
+        <title>Sanal Tarım Bahçem: Su Miktarının Bitki Gelişimine Etkisi</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-SANAL-TARIM-BAHCEM-SCO" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <file href="assets/audio/compare_correct.mp3"/>
+      <file href="assets/audio/compare_intro.mp3"/>
+      <file href="assets/audio/compare_prediction.mp3"/>
+      <file href="assets/audio/compare_retry.mp3"/>
+      <file href="assets/audio/complete.mp3"/>
+      <file href="assets/audio/growth_complete.mp3"/>
+      <file href="assets/audio/growth_intro.mp3"/>
+      <file href="assets/audio/help/altyaziyi_ac.mp3"/>
+      <file href="assets/audio/help/altyaziyi_kapat.mp3"/>
+      <file href="assets/audio/help/bilgi_ekrani.mp3"/>
+      <file href="assets/audio/help/ileri.mp3"/>
+      <file href="assets/audio/help/kaydet.mp3"/>
+      <file href="assets/audio/help/muzigi_ac.mp3"/>
+      <file href="assets/audio/help/muzigi_kapat.mp3"/>
+      <file href="assets/audio/help/sesi_ac.mp3"/>
+      <file href="assets/audio/help/sesi_kapat.mp3"/>
+      <file href="assets/audio/help/tam_ekrana_gec.mp3"/>
+      <file href="assets/audio/help/tam_ekrandan_cik.mp3"/>
+      <file href="assets/audio/help/tekrar_dinle.mp3"/>
+      <file href="assets/audio/intro.mp3"/>
+      <file href="assets/audio/journal_explain.mp3"/>
+      <file href="assets/audio/journal_incomplete.mp3"/>
+      <file href="assets/audio/journal_intro.mp3"/>
+      <file href="assets/audio/observe.mp3"/>
+      <file href="assets/audio/outro_congratulations.mp3"/>
+      <file href="assets/audio/outro_result.mp3"/>
+      <file href="assets/audio/planting_conditions.mp3"/>
+      <file href="assets/audio/planting_incomplete.mp3"/>
+      <file href="assets/audio/planting_intro.mp3"/>
+      <file href="assets/audio/prediction.mp3"/>
+      <file href="assets/audio/prediction_saved.mp3"/>
+      <file href="assets/audio/retry.mp3"/>
+      <file href="assets/audio/water_conditions.mp3"/>
+      <file href="assets/audio/water_different.mp3"/>
+      <file href="assets/audio/water_intro.mp3"/>
+      <file href="assets/backgrounds/greenhouse.webp"/>
+      <file href="assets/backgrounds/greenhouse_exterior.webp"/>
+      <file href="assets/characters/gardener_idle.webp"/>
+      <file href="assets/objects/bean_seed.webp"/>
+      <file href="assets/objects/pot_empty.webp"/>
+      <file href="assets/objects/pot_soil.webp"/>
+      <file href="assets/objects/soil_bag.webp"/>
+      <file href="assets/objects/watering_can.webp"/>
+      <file href="assets/plants/bean/bean_high_day07.webp"/>
+      <file href="assets/plants/bean/bean_high_day14.webp"/>
+      <file href="assets/plants/bean/bean_high_day21.webp"/>
+      <file href="assets/plants/bean/bean_low_day07.webp"/>
+      <file href="assets/plants/bean/bean_low_day14.webp"/>
+      <file href="assets/plants/bean/bean_low_day21.webp"/>
+      <file href="assets/plants/bean/bean_normal_day07.webp"/>
+      <file href="assets/plants/bean/bean_normal_day14.webp"/>
+      <file href="assets/plants/bean/bean_normal_day21.webp"/>
+      <file href="assets/sounds/background_ambience.mp3"/>
+      <file href="assets/sounds/button_click.mp3"/>
+      <file href="assets/sounds/experiment_complete.mp3"/>
+      <file href="assets/sounds/seed_plant.mp3"/>
+      <file href="assets/sounds/soil_pour.mp3"/>
+      <file href="assets/sounds/time_advance.mp3"/>
+      <file href="assets/sounds/watering.mp3"/>
+      <file href="assets/video_frames/intro_last.webp"/>
+      <file href="assets/video_frames/outro_last.webp"/>
+      <file href="assets/videos/intro.mp4"/>
+      <file href="assets/videos/outro.mp4"/>
+      <file href="css/style.css"/>
+      <file href="js/app.js"/>
+      <file href="js/audio.js"/>
+      <file href="js/captions.js"/>
+      <file href="js/engine.js"/>
+      <file href="js/scorm.js"/>
+    </resource>
+  </resources>
+</manifest>
